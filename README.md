@@ -2,7 +2,7 @@
 
 ### Full Stack Developer & AI Engineer · Buenos Aires, Argentina
 
-Desarrollo aplicaciones web y móviles y soluciones con inteligencia artificial. Tengo 5 años de experiencia en desarrollo y me gradué de AI Engineering en Henry. Mi trabajo empieza por comprender la necesidad del usuario y continúa con el diseño, la implementación y el mantenimiento.
+Desarrollo aplicaciones web y móviles y soluciones con inteligencia artificial. Tengo 5 años de experiencia en desarrollo y mi trabajo empieza por comprender la necesidad del usuario y continúa con el diseño, la implementación y el mantenimiento.
 
 En Adecoagro trabajé en aplicaciones para genética, logística y monitoreo en campo, con funciones online/offline, sensores, mapas e imágenes satelitales. También estuve a cargo de publicar aplicaciones en Google Play.
 
