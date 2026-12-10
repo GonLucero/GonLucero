@@ -1,48 +1,68 @@
-<h2 align="center">
-Hi 👋, i'm Gonzalo! 
-</h2>
-<a><img src="https://github.com/GonLucero/Pifinal/blob/main/client/src/Componentes/images/Portada.gif"></a>
+# Gonzalo Lucero
 
-<h2 align="center">
-Full Stack Developer :heart: from Argentina to :earth_americas:
-</h2>
+### Full Stack Developer & AI Engineer · Buenos Aires, Argentina
 
-&nbsp;&nbsp;
+Desarrollo aplicaciones web y móviles y soluciones con inteligencia artificial. Tengo casi 5 años de experiencia en desarrollo y me gradué de AI Engineering en Henry. Mi trabajo empieza por comprender la necesidad del usuario y continúa con el diseño, la implementación y el mantenimiento.
 
+En Adecoagro trabajé en aplicaciones para genética, logística y monitoreo en campo, con funciones online/offline, sensores, mapas e imágenes satelitales. También estuve a cargo de publicar aplicaciones en Google Play.
 
-## :star: Languages and Tools:
+Hoy desarrollo **TRAMA AI STUDIO**, mi emprendimiento de sitios web, agentes de IA, automatizaciones y contenido audiovisual con IA para negocios y profesionales.
 
-<p align="center">
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/w3_html5/w3_html5-ar21.svg"></code>
-  <code><img width="10%" height="50px" src="https://github.com/WanCirone/wancirone/blob/main/logos/1200px-Devicon-css3-plain.svg.png"></code>
-  <code><img width="10%" height="50px" src="https://github.com/WanCirone/wancirone/blob/main/logos/javascript-1.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/git-scm/git-scm-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/getbootstrap/getbootstrap-ar21.svg"></code>
-  <code><img width="10%" height="50px" src="https://github.com/WanCirone/wancirone/blob/main/logos/material-ui-1.svg"></code>
-  <br />
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/reactjs/reactjs-ar21.svg"></code>
-  <code><img width="10%" height="45" src="https://cdn.worldvectorlogo.com/logos/redux.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/nodejs/nodejs-ar21.svg"></code>
-  <code><img  width="10%" height="50px" src="https://github.com/WanCirone/wancirone/blob/main/logos/expressjs.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/postgresql/postgresql-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/sequelizejs/sequelizejs-ar21.svg"></code>
-  <br />
-</p>
+[Conocer TRAMA](https://trama-studios.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/gon-lucero-js/) · [Contactarme](mailto:gonzalom.lucero@gmail.com)
 
-&nbsp;
+## Tecnologías
 
-## :pushpin: Stats
-<p align="center">
-<a><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gonlucero&langs_count=5&theme=tokyonight"></a>
-<a><img src="https://github-readme-stats.vercel.app/api/?username=gonlucero&count_private=true&theme=tokyonight&showicons=true"></a>
-</p>
+| Área | Herramientas y conocimientos |
+| --- | --- |
+| Lenguajes | JavaScript, Python, TypeScript, SQL, PHP |
+| Web y mobile | React, React Native, Expo, Redux, HTML, CSS |
+| Backend y datos | Node.js, Express, PostgreSQL, Sequelize, APIs REST |
+| IA aplicada | LLMs, agentes de IA, RAG, LangChain, Pydantic, modelos multimodales, embeddings |
+| Evaluación y automatización | Langfuse, n8n, MCP, prompt engineering, salidas estructuradas |
+| Desarrollo | Git, GitHub, Codex, Claude, Figma |
 
-##  <a href="https://gonzalo-lucero.vercel.app">:pushpin: My portfolio </h1>
+## Proyectos destacados
 
-&nbsp;
+### LegalMove · Comparación de contratos con agentes de IA
 
-## :paperclip: How to reach me:
-<span >
-<a href="https://www.linkedin.com/in/gon-lucero-js/" ><img width="5%" src="https://github.com/WanCirone/wancirone/blob/main/logos/linkedin-icon.png"> &nbsp;
-<a href="mailto:gonzalom.lucero@gmail.com" ><img width="5%" src="https://github.com/WanCirone/wancirone/blob/main/logos/gmail-icon%20green.png">
-</span>
+Proyecto desarrollado durante AI Engineering en Henry. Dos agentes contextualizan y extraen información de contratos para comparar cambios y producir resultados estructurados. Incluye validación con Pydantic y evaluación de respuestas con Langfuse.
+
+**Stack:** Python, LLMs, LangChain, Pydantic y Langfuse.
+
+[Ver código, arquitectura e instrucciones](https://github.com/GonLucero/henry-ai-engineering/tree/main/M4)
+
+### TRAMA AI STUDIO · Soluciones digitales para negocios
+
+Mi propio emprendimiento: desarrollo sitios web, agentes de IA y automatizaciones a partir de las necesidades de cada negocio. Publiqué el sitio en Netlify desde un repositorio en GitHub. Actualmente trabajo en un módulo con n8n para integrar agentes y flujos de mensajería para WhatsApp e Instagram.
+
+[Visitar TRAMA](https://trama-studios.netlify.app/)
+
+### Fleet / LogiExpress · Aplicaciones para logística
+
+Proyecto colaborativo de gestión de viajes de camiones entre provincias. Combina aplicaciones web y mobile, organización de viajes, pagos y comunicación por chat.
+
+**Stack:** JavaScript, TypeScript, React Native, Node.js, Express, Sequelize y Socket.IO.
+
+[Aplicación mobile](https://github.com/LOGIEXPRESS/Fleet) · [Proyecto web](https://github.com/LOGIEXPRESS/LOGIEXPRESS)
+
+### Videogames · Aplicación full stack
+
+Aplicación para explorar videojuegos mediante una API externa, con búsquedas, filtros y gestión de información.
+
+[Ver repositorio](https://github.com/GonLucero/Videogames-APP)
+
+## Cómo trabajo
+
+Me interesa construir productos con una mirada lógica, funcional y estética. Valoro la comunicación con usuarios y equipos, el pensamiento crítico para revisar resultados y la capacidad de aprender herramientas nuevas cuando el problema lo requiere.
+
+También compartí conocimientos en un taller de React Native en la Universidad Nacional de Tres de Febrero.
+
+## Contacto
+
+Estoy abierto a oportunidades como **AI Engineer** y **Full Stack Developer con IA**, y a proyectos web, mobile y de automatización.
+
+- [LinkedIn](https://www.linkedin.com/in/gon-lucero-js/)
+- [TRAMA AI STUDIO](https://trama-studios.netlify.app/)
+- [Email](mailto:gonzalom.lucero@gmail.com)
+
+Si tenés un proyecto o una oportunidad relacionada, podemos conversar.
